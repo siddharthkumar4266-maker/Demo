@@ -1,2 +1,2 @@
-#welcome to github
+#welcome to gith
 
