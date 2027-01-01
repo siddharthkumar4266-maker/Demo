@@ -1,2 +1,2 @@
-happy new year 2027 in advance 
+happy new year 2027
 
