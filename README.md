@@ -1,2 +1,2 @@
-happy new year 2027
+new day new beginnings 
 
